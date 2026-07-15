@@ -1,0 +1,51 @@
+body {
+    background-color: #000000;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+#quote-container {
+    text-align: center;
+    padding: 40px;
+    background-color: #1e1e1e;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+}
+#quote {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    font-style: italic;
+    /*esto hace que todo tipo de cambio en la opacidad dure solo 0.3 segundos*/
+    transition: opacity 0.3s ease-in-out;
+    opacity: 1; /*aseguramos  que sea visible por defecto jeje*/
+}
+button {
+    background-color: #1049b1;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover {
+    background-color: #005f9e;
+}
+.video-flotante-contenedor {
+    position: fixed;
+    bottom: -160px;
+    left: -20px;
+    z-index: 100;
+}
+.video-flotante {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
